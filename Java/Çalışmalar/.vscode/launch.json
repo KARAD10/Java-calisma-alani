@@ -1,0 +1,196 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "practise2",
+            "request": "launch",
+            "mainClass": "SinavOncesi.practise2",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "Finalnotlar",
+            "request": "launch",
+            "mainClass": "Diziler.Finalnotlar",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "TernaryBuyuk2",
+            "request": "launch",
+            "mainClass": "TernaryBuyuk2",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ekranciktisineolur",
+            "request": "launch",
+            "mainClass": "ekranciktisineolur",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ekranciktisineolur",
+            "request": "launch",
+            "mainClass": "SinavOncesi.ekranciktisineolur",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "sinavnotlari",
+            "request": "launch",
+            "mainClass": "SinavOncesi.sinavnotlari",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "kacinciyuzyilswitchcase",
+            "request": "launch",
+            "mainClass": "SinavOncesi.kacinciyuzyilswitchcase",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "kacinciyuzyil",
+            "request": "launch",
+            "mainClass": "SinavOncesi.kacinciyuzyil",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ticaretsitesi",
+            "request": "launch",
+            "mainClass": "SinavOncesi.ticaretsitesi",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "TekrarEdenlerSayıBulma",
+            "request": "launch",
+            "mainClass": "Diziler.TekrarEdenlerSayıBulma",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "EBveEKbulma",
+            "request": "launch",
+            "mainClass": "Diziler.EBveEKbulma",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "FiyatOrtalamaDiziler",
+            "request": "launch",
+            "mainClass": "Diziler.FiyatOrtalamaDiziler",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "dizilergiris",
+            "request": "launch",
+            "mainClass": "Diziler.dizilergiris",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ForWhileDoWhilenotes",
+            "request": "launch",
+            "mainClass": "ForWhileDoWhilenotes",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ForWhileDoWhileuserfactorial",
+            "request": "launch",
+            "mainClass": "ForWhileDoWhileuserfactorial",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ForWhileDoWhilefactorial",
+            "request": "launch",
+            "mainClass": "ForWhileDoWhilefactorial",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ForWhileDoWhileduplicate",
+            "request": "launch",
+            "mainClass": "ForWhileDoWhileduplicate",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ForWhileDoWhilereverse",
+            "request": "launch",
+            "mainClass": "ForWhileDoWhilereverse",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "TernaryNested",
+            "request": "launch",
+            "mainClass": "TernaryNested",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ForWhileDoWhilemath1",
+            "request": "launch",
+            "mainClass": "ForWhileDoWhilemath1",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ForWhileDoWhileHasan",
+            "request": "launch",
+            "mainClass": "ForWhileDoWhileHasan",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ForWhileDoWhile1to10",
+            "request": "launch",
+            "mainClass": "ForWhileDoWhile1to10",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "ForWhileDoWhile1to5",
+            "request": "launch",
+            "mainClass": "ForWhileDoWhile1to5",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "SwitchCaseHafta",
+            "request": "launch",
+            "mainClass": "SwitchCaseHafta",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "SwitchCaseUcakB",
+            "request": "launch",
+            "mainClass": "SwitchCaseUcakB",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "SwitchCaseAyMevsim",
+            "request": "launch",
+            "mainClass": "SwitchCaseAyMevsim",
+            "projectName": "Çalışmalar_be82da2c"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
